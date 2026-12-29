@@ -1,0 +1,21 @@
+# 凭据与私密配置：永远不进仓库
+.env
+*.env
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
+pairing.txt
+token.txt
+authkey.txt
+
+# 本地数据与产物
+data/
+logs/
+*.log
+__pycache__/
+node_modules/
+dist/
+build/
+.DS_Store
